@@ -195,7 +195,7 @@ export default function Home() {
 
     <section class="section contact" id="contact">
       <div class="contact-container">
-        <img src="/public/images/contact.webp"/>
+        <img src="/images/contact.webp"/>
         <form action="https://formsubmit.co/your@email.com" method="POST">
           <h3 class="contact-title">Contact Us</h3>
           <input type="text" name="name" placeholder="Full Name" required/>
